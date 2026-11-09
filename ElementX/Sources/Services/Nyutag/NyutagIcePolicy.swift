@@ -10,7 +10,7 @@ import Network
 
 enum NyutagIcePolicy {
     /// coturn на nyutag-rtc: отвечает на STUN Binding по UDP. Нет ответа дважды = UDP до SFU мёртв.
-    private static let stunHost = "2.31.27.66"
+    private static let stunHost = "204.10.194.208"
     private static let stunPort: UInt16 = 3478
     private static let attempts = 2
     private static let timeout: TimeInterval = 1.5
